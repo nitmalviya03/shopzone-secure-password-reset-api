@@ -1,0 +1,5 @@
+fastapi==0.136.1
+uvicorn==0.46.0
+passlib==1.7.4
+bcrypt==4.0.1
+pydantic[email]==2.13.3
