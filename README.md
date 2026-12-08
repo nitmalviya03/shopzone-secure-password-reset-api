@@ -1,13 +1,11 @@
-# ShopZone — Password Reset API
-
-> Backend solution for **Ticket #4471 — Account Recovery**. Built as part of the Digital Zone Senior Security Engineer Technical Assessment
+# Password Reset API
 
 ---
 
 ## Overview
 
 A self-service password reset API built with Python and FastAPI, designed with
-security-first principles. This service allows ShopZone customers to recover
+security-first principles. This service allows customers to recover
 their accounts via a time-limited, single-use, cryptographically secure reset
 token — eliminating the need for manual intervention by customer support agents.
 
